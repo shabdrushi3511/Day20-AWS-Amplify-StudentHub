@@ -32,3 +32,14 @@ This is a frontend demonstration. Student records are held in browser memory and
 - Package a web project as a ZIP archive
 - Deploy a website using AWS Amplify
 - Verify a deployment using its public URL
+## Live Demo
+
+🚀 Application: https://day20-studenthub-amplify.amplify.app
+
+## AWS Deployment
+
+- Service: AWS Amplify
+- Deployment method: ZIP Upload
+- Deployment status: Succeeded
+- Hosting: AWS Managed Hosting
+- Protocol: HTTPS
