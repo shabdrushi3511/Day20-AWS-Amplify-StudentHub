@@ -1,0 +1,18 @@
+
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - echo "Preparing StudentHub application"
+
+  build:
+    commands:
+      - echo "Building StudentHub application"
+      - echo "Build completed successfully"
+
+artifacts:
+  files:
+    - '**/*'
+  exclude-paths:
+    - '.git/**/*'
