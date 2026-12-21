@@ -43,3 +43,31 @@ This is a frontend demonstration. Student records are held in browser memory and
 - Deployment status: Succeeded
 - Hosting: AWS Managed Hosting
 - Protocol: HTTPS
+
+## Day 21 – CI Automation using GitHub Actions
+
+### Objective
+Automate project validation whenever code is pushed to GitHub.
+
+### Tools Used
+- GitHub
+- GitHub Actions
+- YAML
+- Node.js
+
+### CI Pipeline Activities
+1. Checkout source code from GitHub.
+2. Verify required project files.
+3. Validate JavaScript syntax.
+4. Execute the CI workflow.
+5. Display successful or failed results.
+
+### Workflow File
+.github/workflows/ci.yml
+
+### Result
+Successfully executed the GitHub Actions CI pipeline.
+Two workflow runs completed successfully.
+
+### Learning
+Learned how Continuous Integration automatically checks code whenever changes are pushed to the main branch.
